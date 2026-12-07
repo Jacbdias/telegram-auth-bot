@@ -16,8 +16,9 @@
 //   - TELEGRAM_SYNC_MAX_REMOCOES (padrão 30): execução que fosse remover mais
 //     planos que isto não remove nenhum e avisa. Protege contra erro em massa.
 //   - Portal fora do ar ou resposta estranha: não remove ninguém.
-//   - Renda Turbinada, Mentoria e Projeto Trump nunca são removidos aqui (o
-//     portal não gerencia esses planos).
+//   - Projeto Trump nunca é removido aqui (o portal não gerencia esse plano).
+//   - Renda Turbinada (Mentoria e Canal) segue a carteira do portal, que tem
+//     prazo: vencida a carteira, o portal manda tirar do grupo.
 
 const crypto = require('crypto');
 const defaultDb = require('./database');
