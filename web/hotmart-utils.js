@@ -6,6 +6,10 @@ const BUILTIN_PLAN_MAPPING = new Map([
   // Mentoria Renda Turbinada
   ['6558190', 'Mentoria Renda Turbinada'],
   ['6568672', 'Mentoria Renda Turbinada'],
+  // Extensões da carteira do Renda Turbinada: devolvem o grupo. O prazo é do
+  // portal (RENDA_TURBINADA_CARTEIRA), e a conferência diária tira quem vence.
+  ['9172789', 'Mentoria Renda Turbinada'], // Extensão de 2 anos
+  ['8349561', 'Mentoria Renda Turbinada'], // Mais 1 ano de Recomendações (antigo)
   ['renda turbinada', 'Mentoria Renda Turbinada'],
   ['mentoria renda turbinada', 'Mentoria Renda Turbinada'],
 
